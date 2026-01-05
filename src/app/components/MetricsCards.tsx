@@ -28,7 +28,7 @@ function Card({ title, value }: { title: string; value: string }) {
   return (
     <div className="rounded-xl border bg-white p-4 shadow-sm">
       <div className="text-xs text-zinc-500">{title}</div>
-      <div className="mt-1 text-2xl font-semibold">{value}</div>
+      <div className="mt-1 text-2xl font-semibold text-zinc-900">{value}</div>
     </div>
   );
 }
