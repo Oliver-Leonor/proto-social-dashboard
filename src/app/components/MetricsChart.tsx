@@ -19,7 +19,7 @@ export function MetricsChart({ points }: { points: MetricPoint[] }) {
 
   return (
     <div className="rounded-xl border bg-white p-4 shadow-sm">
-      <div className="mb-3 text-sm font-medium">
+      <div className="mb-3 text-sm font-medium text-zinc-900">
         Followers & Engagement Rate
       </div>
       <div className="h-72">

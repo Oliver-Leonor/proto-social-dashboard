@@ -31,7 +31,7 @@ export function WorkspaceSwitcher() {
   // ignore select
   return (
     <select
-      className="rounded-md border px-3 py-2 text-sm"
+      className="rounded-md border bg-white px-3 py-2 text-sm text-zinc-900"
       value={workspaceId}
       onChange={(e) => setWorkspaceId(e.target.value)}
     >

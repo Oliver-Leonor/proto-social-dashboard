@@ -12,16 +12,16 @@ export function FiltersBar() {
   return (
     <div className="flex flex-wrap items-center gap-3">
       <select
-        className="rounded-md border px-3 py-2 text-sm"
-        value={platform}
-        onChange={(e) => setPlatform(e.target.value as Platform)}
+        className="rounded-md border bg-white px-3 py-2 text-sm text-zinc-900"
+        value={range}
+        onChange={(e) => setRange(e.target.value as Range)}
       >
         <option value="instagram">Instagram</option>
         <option value="tiktok">TikTok</option>
       </select>
 
       <select
-        className="rounded-md border px-3 py-2 text-sm"
+        className="rounded-md border bg-white px-3 py-2 text-sm text-zinc-900"
         value={range}
         onChange={(e) => setRange(e.target.value as Range)}
       >
